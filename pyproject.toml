@@ -1,0 +1,22 @@
+[project]
+name = "farmacia-movil"
+version = "0.1.0"
+description = "App móvil de Farmacia con Flet y SQLite"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",
+    "reportlab>=4.2,<5",
+]
+
+[tool.flet]
+org = "com.ejemplo.farmacia"
+product = "Farmacia"
+company = "Farmacia"
+copyright = "Copyright (C) 2026 Farmacia"
+
+[tool.flet.app]
+path = "src"
+module = "farmacia_app"
+
+[tool.flet.android]
+adaptive_icon_background = "#9dcbe9"
